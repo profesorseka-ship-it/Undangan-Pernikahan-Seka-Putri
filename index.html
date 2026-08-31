@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seka & Putri — Undangan Pernikahan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ COVER / SAMPUL ============ -->
+  <section id="cover" class="panel panel--dark">
+    <div class="cover-inner">
+      <p class="cover-label">Undangan Pernikahan</p>
+      <h1 class="cover-names">Seka <span class="amp">&amp;</span> Putri</h1>
+      <p class="cover-date">04 Januari 2027</p>
+      <button id="openBtn" class="btn-open">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- Konten hanya muncul setelah tombol dibuka -->
+  <div id="mainContent" class="hidden">
+
+    <!-- ============ QUOTE ============ -->
+    <section class="panel panel--paper narrow">
+      <p class="quote">
+        "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan untukmu,
+        agar kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang."
+      </p>
+      <p class="quote-source">QS. Ar-Rum: 21</p>
+    </section>
+
+    <!-- ============ MEMPELAI ============ -->
+    <section id="couple" class="panel panel--paper">
+      <h2 class="section-title">Kedua Mempelai</h2>
+      <div class="couple-grid">
+        <div class="couple-card">
+          <div class="photo-frame"><img src="images/groom.jpg" alt="Foto Seka Ulin Nuha"></div>
+          <h3>Seka Ulin Nuha</h3>
+        </div>
+        <div class="couple-divider">&amp;</div>
+        <div class="couple-card">
+          <div class="photo-frame"><img src="images/bride.jpg" alt="Foto Putri Yulita Sari"></div>
+          <h3>Putri Yulita Sari</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACARA + COUNTDOWN ============ -->
+    <section id="event" class="panel panel--dark">
+      <h2 class="section-title section-title--light">Waktu &amp; Tempat</h2>
+
+      <div id="countdown" class="countdown">
+        <div class="count-box"><span id="cd-days">00</span><small>Hari</small></div>
+        <div class="count-box"><span id="cd-hours">00</span><small>Jam</small></div>
+        <div class="count-box"><span id="cd-mins">00</span><small>Menit</small></div>
+        <div class="count-box"><span id="cd-secs">00</span><small>Detik</small></div>
+      </div>
+
+      <div class="event-cards">
+        <div class="event-card">
+          <h3>Akad Nikah</h3>
+          <p>Senin, 04 Januari 2027<br>Pukul 09.00 WIB</p>
+        </div>
+        <div class="event-card">
+          <h3>Resepsi</h3>
+          <p>Senin, 04 Januari 2027<br>Pukul 10.00 WIB</p>
+        </div>
+      </div>
+
+      <p class="event-location">
+        Peren, Sendangmulyo,<br>
+        Sarang, Rembang
+      </p>
+      <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&query=Peren%2C+Sendangmulyo%2C+Sarang%2C+Rembang" target="_blank" rel="noopener">Lihat Lokasi di Peta</a>
+    </section>
+
+    <!-- ============ GALERI ============ -->
+    <section id="gallery" class="panel panel--paper">
+      <h2 class="section-title">Momen Kami</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="images/gallery1.jpg" alt="Momen 1"></div>
+        <div class="gallery-item"><img src="images/gallery2.jpg" alt="Momen 2"></div>
+        <div class="gallery-item"><img src="images/gallery3.jpg" alt="Momen 3"></div>
+        <div class="gallery-item"><img src="images/gallery4.jpg" alt="Momen 4"></div>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section id="rsvp" class="panel panel--dark narrow">
+      <h2 class="section-title section-title--light">Konfirmasi Kehadiran</h2>
+      <form id="rsvpForm" class="rsvp-form">
+        <input type="text" id="guestName" placeholder="Nama Anda" required>
+        <select id="guestStatus" required>
+          <option value="" disabled selected>Konfirmasi kehadiran</option>
+          <option value="hadir">Insya Allah Hadir</option>
+          <option value="tidak">Belum Bisa Hadir</option>
+        </select>
+        <textarea id="guestMessage" placeholder="Tulis ucapan & doa untuk kedua mempelai" rows="3"></textarea>
+        <button type="submit" class="btn-open">Kirim</button>
+      </form>
+      <p id="rsvpNote" class="rsvp-note"></p>
+    </section>
+
+    <!-- ============ UCAPAN ============ -->
+    <section id="wishes" class="panel panel--paper narrow">
+      <h2 class="section-title">Ucapan &amp; Doa</h2>
+      <div id="wishList" class="wish-list"></div>
+    </section>
+
+    <!-- ============ AMPLOP DIGITAL ============ -->
+    <section id="gift" class="panel panel--dark narrow">
+      <h2 class="section-title section-title--light">Amplop Digital</h2>
+      <p class="gift-text">Doa restu Anda adalah hadiah terbaik. Namun jika ingin memberi tanda kasih:</p>
+      <div class="gift-card">
+        <p class="gift-number">6034 0102 1925 537</p>
+        <p class="gift-owner">a.n. Seka Ulin Nuha</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Dengan penuh cinta,</p>
+      <p class="footer-names">Seka &amp; Putri</p>
+    </footer>
+
+  </div>
+
+  <button id="musicToggle" class="music-toggle" aria-label="Putar musik">♪</button>
+  <audio id="bgMusic" src="music/song.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
